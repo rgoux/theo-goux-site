@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 220" role="img" aria-label="Theo Goux wordmark">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c54d2"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="220" fill="none"/>
+  <g transform="translate(28 42)">
+    <circle cx="52" cy="52" r="44" fill="url(#g)" opacity="0.95"/>
+    <path d="M26 62c10-14 18-22 26-22s16 8 26 22c-8 12-17 18-26 18s-18-6-26-18z" fill="#0b0b0f" opacity="0.9"/>
+    <circle cx="44" cy="52" r="6" fill="#fff"/>
+    <circle cx="60" cy="52" r="6" fill="#fff"/>
+
+    <text x="120" y="48" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="56" font-weight="900" fill="#0b0b0f">Theo</text>
+    <text x="120" y="102" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="56" font-weight="900" fill="#0b0b0f">Goux</text>
+    <text x="120" y="138" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="16" font-weight="700" fill="#4b4f5c">Cape Cod • Student-athlete (public mentions)</text>
+  </g>
+</svg>

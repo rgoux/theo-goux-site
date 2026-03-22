@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Theo Goux — Cape Cod</title>
+  <meta name="description" content="A simple informational profile for Theo Goux (Cape Cod)." />
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="index.html" aria-label="Theo Goux home">
+          <img src="assets/mark.svg" alt="Theo Goux" />
+        </a>
+        <div class="navlinks" aria-label="Primary">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="highlights.html">Highlights</a>
+          <a data-nav href="about.html">About</a>
+        </div>
+        <a class="cta" href="highlights.html">See mentions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="kicker"><span class="dot"></span> public info • local mentions • draft profile</div>
+        <h1>Theo Goux</h1>
+        <p class="lede">A modern, lightweight profile site based on public local sports mentions. This is a draft—if Theo wants to add official bio, stats, photos, or links, we can upgrade it.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">What he’s known for (from public mentions)</h2>
+        <p class="sectionP">In Cape Cod-area high school sports coverage, Theo Goux is mentioned in the context of Bourne High School boys’ soccer—highlighted for midfield connection play and defensive tackling.</p>
+
+        <div class="cards">
+          <div class="card">
+            <span class="badge">Soccer</span>
+            <h3>Midfield presence</h3>
+            <p>Mentioned for linking play in the midfield in local game coverage.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Defense</span>
+            <h3>Tackling</h3>
+            <p>Called out for strong tackling in a roundup recap.</p>
+          </div>
+          <div class="card">
+            <span class="badge">Cape Cod</span>
+            <h3>Local coverage</h3>
+            <p>Appears in Cape Cod Times and CapeNews.net sports articles.</p>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:14px">
+          <h3 style="margin:0 0 10px">Privacy note</h3>
+          <p class="sectionP" style="margin:0">This site intentionally avoids personal contact details. If Theo wants a public contact section or official recruiting/portfolio links, we should add them only with his approval.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footerGrid">
+        <div>© <span id="y"></span> Theo Goux (draft profile)</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap">
+          <a href="highlights.html">Highlights</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
